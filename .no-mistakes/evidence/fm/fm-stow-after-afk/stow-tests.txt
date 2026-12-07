@@ -1,0 +1,10 @@
+== tests/fm-afk-stow.test.sh
+1..6
+ok - stow: an idle away window with the flag is due
+ok - stow: no flag, no record, and quiet mode are never due
+ok - stow: a live worker, a wake row, and dispatchable queued work defer it; secondmates and held work do not
+ok - stow: a manual backlog is never idle
+ok - stow: one claim per window, replaced mandates included, and the outcome reads back
+ok - stow: a new window gets its own claim and prunes the old marker
+== tests/fm-claude-stop-autoarm.test.sh
+ok - auto-arm: an away-stow hand-off rewakes main after its turn ended the need
